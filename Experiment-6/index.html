@@ -3,38 +3,27 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Student Registration Form</title>
+<title>E-commerce Product Page</title>
+<style>
+  body { margin: 10px; font-family: Arial, sans-serif; background: #f7f8fc; }
+  header { background: #222; color: white; text-align: center; padding: 10px; font-size: 24px; font-weight: bold; }
+  .card { width: 300px; margin: 15px auto; padding: 10px; background: white; border: 1px solid #ddd; border-radius: 6px; }
+  .card img { width: 100%; height: 180px; object-fit: cover; border: 1px solid #ddd; background: #f0f0f0; }
+  h3 { font-size: 15px; margin: 10px 0 5px; }
+  .desc { font-size: 11px; color: #666; }
+  .price { color: #0a7a3b; font-weight: bold; }
+  .old { color: #999; margin-left: 8px; font-weight: normal; }
+  button { width: 100%; height: 34px; background: #0066cc; color: white; border: none; border-radius: 4px; cursor: pointer; }
+</style>
 </head>
 <body>
-  <h1 align="center">Student Registration Form</h1>
-  <hr>
-  <form method="post" action="submit.html">
-    <p><label for="name">Full Name:</label>
-      <input type="text" id="name" name="name" placeholder="Enter your full name" required></p>
-    <p><label for="email">Email:</label>
-      <input type="email" id="email" name="email" placeholder="Enter valid email address" required></p>
-    <p><label for="pass">Password:</label>
-      <input type="password" id="pass" name="password" placeholder="Enter password" required></p>
-    <p>Gender:
-      <input type="radio" id="m" name="gender" value="male" required> <label for="m">Male</label>
-      <input type="radio" id="f" name="gender" value="female"> <label for="f">Female</label>
-      <input type="radio" id="o" name="gender" value="other"> <label for="o">Other</label></p>
-    <p><label for="course">Course:</label>
-      <select id="course" name="course" required>
-        <option value="">-- Select Course --</option>
-        <option>CSE</option>
-        <option>IT</option>
-        <option>ECE</option>
-        <option>EN</option>
-      </select></p>
-    <p><label for="phone">Contact No:</label>
-      <input type="tel" id="phone" name="phone" placeholder="Enter phone number" required></p>
-    <p><label for="address">Address:</label><br>
-      <textarea id="address" name="address" rows="4" cols="35" placeholder="Enter your address"></textarea></p>
-    <input type="submit" value="Register">
-    <input type="reset" value="Clear">
-  </form>
-  <hr>
-  <p align="center">&copy; 2025 Student Registration Portal</p>
+  <header>ShopEasy</header>
+  <div class="card">
+    <img src="https://i.pinimg.com/originals/72/19/50/7219507b0dfc7e4391a72d04f60b0f7a.png" alt="Green cotton T-shirt">
+    <h3>Classic Cotton T-Shirt</h3>
+    <p class="desc">Soft, breathable cotton. Regular fit. Available in multiple colors.</p>
+    <p class="price">&#8377;799 <del class="old">&#8377;1,199</del></p>
+    <button>Add to Cart</button>
+  </div>
 </body>
 </html>
